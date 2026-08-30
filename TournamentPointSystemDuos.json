@@ -1,0 +1,1 @@
+{"place_points":{"1":150,"2":125,"3":100,"5":50,"10":25,"15":15},"elimination_points":4,"kills_cap":8,"match_play_cap":0,"use_best_matches":0,"tiebreaking_enabled":false,"tiebreaker":["AVERAGE_PLACEMENT","AVERAGE_ELIMINATIONS","AVERAGE_TIME_SURVIVED","WINS"]}
