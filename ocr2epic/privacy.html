@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>OCR2EPIC Privacy Policy</title>
+<style>
+  :root { --accent: #12A7CF; --text: #1f2933; --muted: #5f6b76; --bg: #f6f9fb; --card: #ffffff; --line: #e3eaee; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--text); background: var(--bg); line-height: 1.6; }
+  header { background: var(--accent); color: #fff; padding: 2.2rem 1rem; }
+  header .wrap, main { max-width: 760px; margin: 0 auto; }
+  header h1 { margin: 0 0 .3rem; font-size: 1.9rem; }
+  header p { margin: 0; opacity: .95; }
+  main { padding: 1.5rem 1rem 3rem; }
+  section { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; padding: 1rem 1.25rem; margin: 1rem 0; }
+  h2 { font-size: 1.25rem; margin: 0 0 .5rem; color: var(--accent); }
+  p, li { font-size: 1rem; }
+  ul { padding-left: 1.2rem; margin: .4rem 0; }
+  li { margin: .3rem 0; }
+  a { color: var(--accent); }
+  .intro { margin-top: 0; }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 0 1rem 2rem; }
+  @media (max-width: 480px) { header h1 { font-size: 1.5rem; } section { padding: .9rem 1rem; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>OCR2EPIC Privacy Policy</h1>
+    <p>Last updated: 10 December 2026</p>
+  </div>
+</header>
+<main>
+  <section class="intro">
+    <p>OCR2EPIC is a Discord bot that turns Epic name screenshots into Epic IDs and helps server staff with tournament and customs lookups. It answers the commands you run, and keeps a small record for each server.</p>
+    <p>This policy explains what we save, how it's used, who receives it, how long it stays, how to ask for deletion, and which Discord intents the bot uses.</p>
+  </section>
+
+  <section>
+    <h2>1. What we collect</h2>
+    <ul>
+      <li><strong>Server records</strong> for trials, subscriptions (including the Stripe customer and subscription IDs and the Discord user ID of the person who bought the subscription), manual grants, and server settings.</li>
+      <li><strong>Saved replay channels</strong>: the channel and mode name a server maps for /getreplayid.</li>
+      <li><strong>Command usage logs</strong>: which command was run, in which server, by which user, and when.</li>
+      <li><strong>OCR request logs</strong>: when it ran, the server and user, which text-recognition engine answered, whether it worked, and how long it took.</li>
+      <li><strong>Blacklist entries</strong>: if someone is blacklisted, we store the user ID, the reason, and who added it and when.</li>
+      <li><strong>Fuzzy search tournament-played records</strong>: Epic account IDs and the tournaments they recently played, taken from Yunite tournament data, used by fuzzy search.</li>
+    </ul>
+    <p>We don't save your images or the full text read from them. Names and IDs the bot finds may appear in our operational logs. We do not store card numbers or email addresses, because payments are handled by Stripe.</p>
+  </section>
+
+  <section>
+    <h2>2. How it's used</h2>
+    <ul>
+      <li>To run commands, apply the free daily /ocr limit, and match a subscription to the right server.</li>
+      <li>A server's member count can affect which price applies. The count is recorded in startup logs, and we do not store a member list.</li>
+      <li>The Discord reply shows the text that was read from an image.</li>
+      <li>The bot owner can access these records to run and support the service. We do not sell this data.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. Who it's shared with</h2>
+    <ul>
+      <li><strong>Text-recognition services</strong>: /ocr sends your image to third-party text-recognition services so the text can be read.</li>
+      <li><strong>Epic Games</strong>: names and Epic account IDs may be sent to Epic Games, when that lookup is set up.</li>
+      <li><strong>fortnite-api.com</strong>: names and Epic account IDs may be sent to fortnite-api.com.</li>
+      <li><strong>Yunite</strong>: Yunite commands send the Discord ID or Epic ID to Yunite for that server. /ocr also sends a detected Epic ID there.</li>
+      <li><strong>Stripe</strong>: Stripe receives the server ID and the purchaser's Discord user ID. Card details stay with Stripe.</li>
+      <li><strong>Discord</strong>: the bot runs on Discord. Operational logs are kept on the bot's server and may also be posted to private Discord log channels the owner controls.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. How long it's kept</h2>
+    <ul>
+      <li><strong>OCR request logs and command usage logs</strong> are deleted automatically after 180 days.</li>
+      <li><strong>Daily /ocr limit counters</strong> are deleted after 14 days.</li>
+      <li><strong>Fuzzy search tournament-played records</strong> are deleted after 14 days.</li>
+      <li><strong>Billing, subscription, trial, grant and settings records</strong> are kept for as long as they are needed to run the service, including after the bot leaves a server.</li>
+    </ul>
+    <p>Images and the full text read from them are not kept.</p>
+  </section>
+
+  <section>
+    <h2>5. Your choices and deletion requests</h2>
+    <ul>
+      <li>Lookups run only for commands that need them, such as /ocr, /usercheck, /getreplayid, and /match.</li>
+      <li>A member with Administrator or Manage Server can download their server's logs with /export usage and /export ocr.</li>
+      <li>Server admins can remove saved replay channels themselves with /replayid-channels remove.</li>
+      <li>For deletion requests or any other data request, contact the bot owner (MindOfNick) on Discord through our <a href="https://discord.com/invite/6zU9hrw3Be">support server</a>. The bot owner's Discord user ID is 470309026794831883.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. Privileged Discord intents</h2>
+    <p>OCR2EPIC uses none of Discord's privileged Gateway intents. It runs on Discord's default intents only, so it does not use the Message Content, Server Members or Presence intents.</p>
+  </section>
+
+  <section>
+    <h2>7. Changes and contact</h2>
+    <p>If this policy changes, the "Last updated" date at the top will be updated. Questions about this policy can go to the bot owner on Discord through our <a href="https://discord.com/invite/6zU9hrw3Be">support server</a>.</p>
+  </section>
+</main>
+<footer>OCR2EPIC &middot; Last updated: 10 December 2026</footer>
+</body>
+</html>
