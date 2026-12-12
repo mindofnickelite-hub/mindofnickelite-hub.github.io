@@ -29,7 +29,7 @@
 <header>
   <div class="wrap">
     <h1>OCR2EPIC Privacy Policy</h1>
-    <p>Last updated: 10 December 2026</p>
+    <p>Last updated: 12 December 2026</p>
   </div>
 </header>
 <main>
@@ -42,19 +42,24 @@
     <h2>1. What we collect</h2>
     <ul>
       <li><strong>Server records</strong> for trials, subscriptions (including the Stripe customer and subscription IDs and the Discord user ID of the person who bought the subscription), manual grants, and server settings.</li>
+      <li><strong>Trial history</strong>: one record per server that had a trial, including who started a self-serve trial. There is one recorded trial per server, and the record is not deleted when the trial ends or when the bot leaves.</li>
+      <li><strong>Dashboard settings</strong> for each server, set from Discord or, when it is available, the website dashboard: command toggles, role and channel rules, Dashboard Access Roles, and an optional logging channel. Lines posted to a logging channel can include the command, whether an OCR run succeeded, how long it took, and the Discord user ID, and never include screenshots, image URLs, text read from images, or player names.</li>
+      <li><strong>Per-person daily command counts</strong>, when a server sets a per-person daily cap on a command: how many times a person successfully used that command on a UTC day.</li>
+      <li><strong>Dashboard and setting change audit</strong>: a short record of dashboard and Discord setting changes, covering who changed what and when. It never includes screenshots, OCR text, or player names.</li>
       <li><strong>Saved replay channels</strong>: the channel and mode name a server maps for /getreplayid.</li>
       <li><strong>Command usage logs</strong>: which command was run, in which server, by which user, and when.</li>
       <li><strong>OCR request logs</strong>: when it ran, the server and user, which text-recognition engine answered, whether it worked, and how long it took.</li>
       <li><strong>Blacklist entries</strong>: if someone is blacklisted, we store the user ID, the reason, and who added it and when.</li>
+      <li><strong>Server blacklist entries</strong>: if a server is blocked, we store the server ID, the reason, and who added it and when. A server block does not remove the bot from the server.</li>
       <li><strong>Fuzzy search tournament-played records</strong>: Epic account IDs and the tournaments they recently played, taken from Yunite tournament data, used by fuzzy search.</li>
     </ul>
-    <p>We don't save your images or the full text read from them. Names and IDs the bot finds may appear in our operational logs. We do not store card numbers or email addresses, because payments are handled by Stripe.</p>
+    <p>We don't save your images or the full text read from them. Names and IDs the bot finds may appear in our operational logs. We do not store card numbers or email addresses, because payments are handled by Stripe. When the website dashboard is available, dashboard sign-in is handled by the website.</p>
   </section>
 
   <section>
     <h2>2. How it's used</h2>
     <ul>
-      <li>To run commands, apply the free daily /ocr limit, and match a subscription to the right server.</li>
+      <li>To run commands, apply limits (including the free daily /ocr limit and any per-person daily command caps), and match a subscription to the right server.</li>
       <li>A server's member count can affect which price applies. The count is recorded in startup logs, and we do not store a member list.</li>
       <li>The Discord reply shows the text that was read from an image.</li>
       <li>The bot owner can access these records to run and support the service. We do not sell this data.</li>
@@ -69,17 +74,17 @@
       <li><strong>fortnite-api.com</strong>: names and Epic account IDs may be sent to fortnite-api.com.</li>
       <li><strong>Yunite</strong>: Yunite commands send the Discord ID or Epic ID to Yunite for that server. /ocr also sends a detected Epic ID there.</li>
       <li><strong>Stripe</strong>: Stripe receives the server ID and the purchaser's Discord user ID. Card details stay with Stripe.</li>
-      <li><strong>Discord</strong>: the bot runs on Discord. Operational logs are kept on the bot's server and may also be posted to private Discord log channels the owner controls.</li>
+      <li><strong>Discord</strong>: the bot runs on Discord. Operational logs are kept on the bot's server and may also be posted to private Discord log channels the owner controls. If a server sets a logging channel, short log lines are posted there without screenshots, text read from images, or player names.</li>
     </ul>
   </section>
 
   <section>
     <h2>4. How long it's kept</h2>
     <ul>
-      <li><strong>OCR request logs and command usage logs</strong> are deleted automatically after 180 days.</li>
+      <li><strong>OCR request logs and command usage logs</strong> are deleted automatically after 180 days, together with <strong>per-person daily command counts</strong>.</li>
       <li><strong>Daily /ocr limit counters</strong> are deleted after 14 days.</li>
       <li><strong>Fuzzy search tournament-played records</strong> are deleted after 14 days.</li>
-      <li><strong>Billing, subscription, trial, grant and settings records</strong> are kept for as long as they are needed to run the service, including after the bot leaves a server.</li>
+      <li><strong>Billing, subscription, trial, trial history, server, grant, dashboard settings, block entry and audit records</strong> are kept for as long as they are needed to run the service, including after the bot leaves a server, and are not deleted on the 180-day schedule.</li>
     </ul>
     <p>Images and the full text read from them are not kept.</p>
   </section>
@@ -104,6 +109,6 @@
     <p>If this policy changes, the "Last updated" date at the top will be updated. Questions about this policy can go to the bot owner on Discord through our <a href="https://discord.com/invite/6zU9hrw3Be">support server</a>.</p>
   </section>
 </main>
-<footer>OCR2EPIC &middot; Last updated: 10 December 2026</footer>
+<footer>OCR2EPIC &middot; Last updated: 12 December 2026</footer>
 </body>
 </html>
