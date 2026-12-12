@@ -105,7 +105,23 @@
   </section>
 
   <section>
-    <h2>7. Changes and contact</h2>
+    <h2>7. Website Dashboard, Cookies &amp; Billing</h2>
+    <p>The OCR2EPIC website dashboard lets authorised server administrators view usage and manage server settings and billing. You sign in with Discord, and the dashboard only shows servers you are allowed to manage.</p>
+    <ul>
+      <li><strong>Strictly necessary cookies</strong>: the dashboard uses only two cookies, both needed to sign you in securely:
+        <ul>
+          <li><code>ocr2epic_session</code> keeps you signed in. It holds your Discord user ID, username, display name, and avatar hash, together with your Discord OAuth access and refresh tokens, which are encrypted. It is HttpOnly (so page scripts cannot read it), Secure when served over HTTPS, SameSite=Lax, and lasts up to 7 days.</li>
+          <li><code>ocr2epic_oauth_state</code> is a short-lived cookie used only while you sign in with Discord, to protect the sign-in against cross-site request forgery (CSRF). It expires after 10 minutes or as soon as sign-in finishes.</li>
+        </ul>
+        Your browser may also remember which server you last selected on the dashboard. We do not use analytics scripts, advertising cookies, or third-party trackers.
+      </li>
+      <li><strong>Dashboard audit log</strong>: when an authorised server administrator makes a configuration or billing change on the web dashboard, we store their Discord user ID, their role category (for example server owner or server admin), the server, a short action label, any setting it applied to, a short summary of the change, and the time, for audit purposes. Dashboard audit records never include screenshots, OCR text, Epic names, or player names.</li>
+      <li><strong>Web billing and Stripe</strong>: when a server subscribes through Stripe Checkout on the web dashboard, we store the Stripe customer ID, the Stripe subscription ID, and the Discord user ID of the administrator who bought it against that server, so that only the original purchaser can manage billing through the Stripe Billing Portal. Card details are entered on Stripe and are never stored by us.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>8. Changes and contact</h2>
     <p>If this policy changes, the "Last updated" date at the top will be updated. Questions about this policy can go to the bot owner on Discord through our <a href="https://discord.com/invite/6zU9hrw3Be">support server</a>.</p>
   </section>
 </main>
