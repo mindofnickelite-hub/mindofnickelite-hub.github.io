@@ -29,7 +29,7 @@
 <header>
   <div class="wrap">
     <h1>OCR2EPIC Privacy Policy</h1>
-    <p>Last updated: 12 December 2026</p>
+    <p>Last updated: 21 December 2026</p>
   </div>
 </header>
 <main>
@@ -52,6 +52,7 @@
       <li><strong>Blacklist entries</strong>: if someone is blacklisted, we store the user ID, the reason, and who added it and when.</li>
       <li><strong>Server blacklist entries</strong>: if a server is blocked, we store the server ID, the reason, and who added it and when. A server block does not remove the bot from the server.</li>
       <li><strong>Fuzzy search tournament-played records</strong>: Epic account IDs and the tournaments they recently played, taken from Yunite tournament data, used by fuzzy search.</li>
+      <li><strong>Stylized display-name cache</strong>: to improve OCR name-matching accuracy for stylized (non-ASCII) Fortnite names, OCR2EPIC may temporarily cache public stylized Epic Games display names, along with a simplified text form of each name used only for matching. This cache holds only those public display names. It does not store Epic account IDs, Discord user IDs, or Discord server IDs.</li>
     </ul>
     <p>We don't save your images or the full text read from them. Names and IDs the bot finds may appear in our operational logs. We do not store card numbers or email addresses, because payments are handled by Stripe. When the website dashboard is available, dashboard sign-in is handled by the website.</p>
   </section>
@@ -84,6 +85,7 @@
       <li><strong>OCR request logs and command usage logs</strong> are deleted automatically after 180 days, together with <strong>per-person daily command counts</strong>.</li>
       <li><strong>Daily /ocr limit counters</strong> are deleted after 14 days.</li>
       <li><strong>Fuzzy search tournament-played records</strong> are deleted after 14 days.</li>
+      <li><strong>Stylized display-name cache</strong> entries expire automatically after 180 days of inactivity. Every matched name is checked live against Epic Games, and any cached name that no longer exists on Epic Games is removed automatically.</li>
       <li><strong>Billing, subscription, trial, trial history, server, grant, dashboard settings, block entry and audit records</strong> are kept for as long as they are needed to run the service, including after the bot leaves a server, and are not deleted on the 180-day schedule.</li>
     </ul>
     <p>Images and the full text read from them are not kept.</p>
@@ -125,6 +127,6 @@
     <p>If this policy changes, the "Last updated" date at the top will be updated. Questions about this policy can go to the bot owner on Discord through our <a href="https://discord.com/invite/6zU9hrw3Be">support server</a>.</p>
   </section>
 </main>
-<footer>OCR2EPIC &middot; Last updated: 12 December 2026</footer>
+<footer>OCR2EPIC &middot; Last updated: 21 December 2026</footer>
 </body>
 </html>
